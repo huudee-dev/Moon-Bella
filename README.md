@@ -1,2 +1,2 @@
 # Moon-Bella
-Responsive e-commerce jewelry store built with HTML, CSS, and JavaScript.
+E-commerce jewelry storefront UI/UX showcase built with HTML, CSS, and JavaScript.
