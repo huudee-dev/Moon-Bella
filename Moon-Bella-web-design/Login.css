@@ -1,0 +1,67 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #fcf9ec;
+  }
+
+  .container {
+    display: flex;
+    background: bisque;
+    box-shadow: 0 0 10px rgba(223, 81, 81, 0.1);
+    overflow: hidden;
+    width: 650px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.welcome-section {
+    background: #8B4513;
+    background-image: url(Image/logone.jpg);
+    background-position: center;
+    color: rgb(247, 245, 244);
+    padding: 40px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.form-section {
+    flex: 1;
+    padding: 40px;
+}
+  
+.moon-balle-form input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    color: #8B4513;
+    background-color: rgb(255, 255, 255);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.moon-balle-form button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    color: #8B4513;
+    background-color: rgb(255, 255, 255);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.moon-balle-form button {
+    background: #8B4513;
+    color: rgba(3, 3, 3, 0.589);
+    cursor: pointer;
+}
+
+.moon-balle-form button:hover {
+    background: #aaa8a5;
+}
+

@@ -1,0 +1,86 @@
+.product-one {
+    
+    padding: 20px;
+    text-align: center;
+    width: 20%;
+    margin: 10px;
+    display: inline-block;
+    background-color: bisque;
+}
+
+.product-two {
+    
+    padding: 20px;
+    text-align: center;
+    width: 20%;
+    margin: 10px;
+    display: inline-block;
+    background-color: bisque;
+}
+
+.product-three {
+    
+    padding: 20px;
+    border-color: #85692f;
+    text-align: center;
+    width: 20%;
+    margin: 10px;
+    display: inline-block;
+    background-color: bisque;
+}
+
+.product-four {
+    
+    padding: 20px;
+    border: #85692f;
+    text-align: center;
+    width: 20%;
+    margin: 10px;
+    display: inline-block;
+    background-color: bisque;
+}
+
+.product-five {
+    
+    padding: 20px;
+    border: #85692f;
+    text-align: center;
+    width: 20%;
+    margin: 10px;
+    display: inline-block;
+    background-color: bisque;
+}
+
+.product-six {
+    
+    padding: 20px;
+    border: #85692f;
+    text-align: center;
+    width: 20%;
+    margin: 10px;
+    display: inline-block;
+    background-color: bisque;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 18px;
+    color: #584631;
+    margin: 10px 0;
+}
+
+.add-to-cart {
+    
+    color: rgb(90, 63, 32);
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.add-to-cart:hover {
+    color: black;
+}
